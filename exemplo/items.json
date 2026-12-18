@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "name": "Pharmacy to ward 4B",
+   "distance_m": 320,
+   "elevator_wait_min": 4,
+   "urgency_pct": 85,
+   "sterile_priority_pct": 60
+  },
+  {
+   "name": "Lab samples to analysis",
+   "distance_m": 210,
+   "elevator_wait_min": 2,
+   "urgency_pct": 95,
+   "sterile_priority_pct": 80
+  },
+  {
+   "name": "Sterile kits to operating theatre",
+   "distance_m": 450,
+   "elevator_wait_min": 7,
+   "urgency_pct": 90,
+   "sterile_priority_pct": 100
+  },
+  {
+   "name": "Linen round, night shift",
+   "distance_m": 520,
+   "elevator_wait_min": 3,
+   "urgency_pct": 30,
+   "sterile_priority_pct": 40
+  },
+  {
+   "name": "Meal trays to recovery",
+   "distance_m": 180,
+   "elevator_wait_min": 5,
+   "urgency_pct": 55,
+   "sterile_priority_pct": 35
+  }
+ ]
+}
